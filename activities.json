@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-05",
   "items": [
     {
       "repo": "vu23560lesson1deck",
@@ -298,6 +298,14 @@
       "created": "2026-11-25"
     },
     {
+      "repo": "vu23560lesson8revision",
+      "url": "https://teacherfrances.github.io/vu23560lesson8revision/",
+      "lesson": 8,
+      "type": "revision",
+      "title": "Summer in the city: Christmas revision",
+      "created": "2026-12-05"
+    },
+    {
       "repo": "vu23560lesson8doublejeopardy",
       "url": "https://teacherfrances.github.io/vu23560lesson8doublejeopardy/",
       "lesson": 8,
@@ -312,6 +320,30 @@
       "type": "escape",
       "title": "Stuck in the Giant Tree: a Christmas escape room",
       "created": "2026-11-25"
+    },
+    {
+      "repo": "vu23560lesson9deck",
+      "url": "https://teacherfrances.github.io/vu23560lesson9deck/",
+      "lesson": 9,
+      "type": "deck",
+      "title": "Lesson 9: Christmas, Aussie style",
+      "created": "2026-12-05"
+    },
+    {
+      "repo": "vu23560lesson9doublejeopardy",
+      "url": "https://teacherfrances.github.io/vu23560lesson9doublejeopardy/",
+      "lesson": 9,
+      "type": "jeopardy",
+      "title": "Christmas, Aussie style: Double Jeopardy",
+      "created": "2026-12-05"
+    },
+    {
+      "repo": "vu23560lesson9aussiejinglebells",
+      "url": "https://teacherfrances.github.io/vu23560lesson9aussiejinglebells/",
+      "lesson": 9,
+      "type": "other",
+      "title": "Sing it: Aussie Jingle Bells",
+      "created": "2026-12-05"
     },
     {
       "repo": "vu23560christmasboardgame",
